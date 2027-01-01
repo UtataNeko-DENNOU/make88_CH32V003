@@ -22,9 +22,6 @@ make88_CH32V003/
 │   ├── Make88_LED_Case_v5_7_1-SpacerFrameWithBridge.stl      # 旧版　プッシュボタン一体型スペーサー枠
 │   ├── Make88_LED_Case_v5_7_1-SlideLid.stl                   # 旧版　スライド式裏蓋（段付きレール＆ロック機構付き）
 │   └── Make88_LED_Case_v5_7_1.FCStd                          # 旧版　FreeCAD　モデルデータ
-
-
-
 └── ArduinoIDE/                                               # Arduinoスケッチ・フォントデータ
     ├── make88_CH32V003_matrix_PD7/                           # 【事前準備】PD7(NRST)のGPIO化ツール
     ├── make88_CH32V003_matrix_led_all_patterns_v2/           # 【第3章】総合動作確認テスト C109 冬コミデモ使用
