@@ -70,7 +70,7 @@ make88_CH32V003/
 1. Arduino IDE の **「ファイル」→「基本設定」** を開き、「追加のボードマネージャのURL」に以下を追加します。
 
    ```text
-   [https://github.com/openwch/board_manager_files/raw/main/package_ch32v_index.json](https://github.com/openwch/board_manager_files/raw/main/package_ch32v_index.json)
+   https://github.com/openwch/board_manager_files/raw/main/package_ch32v_index.json
    ```
 
 2. **「ツール」→「ボード」→「ボードマネージャ」** で `CH32` を検索し、**`CH32 MCU EVT Boards`** をインストールします。
