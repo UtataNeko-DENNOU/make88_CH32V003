@@ -15,12 +15,12 @@ make88_CH32V003/
 ├── STL/                                                      # 専用3Dプリントケース STLデータ一式 (v5.17)
 │   ├── Make88_LED_Case_v5_17_Final-CaseBody.stl              # ケース本体
 │   ├── Make88_LED_Case_v5_17_Final-SpacerFrameWithBridge.stl # プッシュボタン一体型スペーサー枠
-│   └── Make88_LED_Case_v5_17_Final-SlideLid.stl              # スライド式裏蓋（段付きレール＆ロック機構付き）
-│   └── Make88_LED_Case_v5_17_Final.FCStd                     # FreeCAD　モデルデータ
-│   └── make88_pcb_data.stl                                   # PCB to stlデータ（モデル位置調整・確認用）
+│   ├── Make88_LED_Case_v5_17_Final-SlideLid.stl              # スライド式裏蓋（段付きレール＆ロック機構付き）
+│   ├── Make88_LED_Case_v5_17_Final.FCStd                     # FreeCAD　モデルデータ
+│   ├── make88_pcb_data.stl                                   # PCB to stlデータ（モデル位置調整・確認用）
 │   ├── Make88_LED_Case_v5_7_1-CaseBody.stl                   # ケース本体
 │   ├── Make88_LED_Case_v5_7_1-SpacerFrameWithBridge.stl      # 旧版　プッシュボタン一体型スペーサー枠
-│   └── Make88_LED_Case_v5_7_1-SlideLid.stl                   # 旧版　スライド式裏蓋（段付きレール＆ロック機構付き）
+│   ├── Make88_LED_Case_v5_7_1-SlideLid.stl                   # 旧版　スライド式裏蓋（段付きレール＆ロック機構付き）
 │   └── Make88_LED_Case_v5_7_1.FCStd                          # 旧版　FreeCAD　モデルデータ
 
 
