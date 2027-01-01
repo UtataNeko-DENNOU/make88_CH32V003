@@ -32,7 +32,7 @@ make88_CH32V003/
 | スケッチ / ファイル名 | 書籍対応 | 概要・用途 |
 | :--- | :--- | :--- |
 | `make88_CH32V003_matrix_PD7.ino` | **事前準備** | リセット端子（NRST）を LED 行ドライブ（`PD7`）へ切り替える Option Byte 設定ツール |
-| `make88_CH32V003_matrix_led_all_patterns.ino` | **第3章** | 実装後の極性・不点灯・短絡・電源耐性をボタン1つで検証する総合テスト |
+| `make88_CH32V003_matrix_led_all_patterns_v2.ino` | **第3章** | 実装後の極性・不点灯・短絡・電源耐性をボタン1つで検証する総合テスト |
 | `make88_CH32V003_matrix_longpress_gauge.ino` | **第3章** | 1ボタン操作用の長押しプログレスゲージ＆達成演出デモ |
 | `make88_CH32V003_matrix_photo_display.ino` | **展示・撮影** | 静止パターン（ドット絵・文字）をボタンで順送り表示するデモコード |
 | `make88_CH32V003_matrix_scroll_complete.ino` | **第4章** | ひらがな（濁点・半濁点分離合成）・英数字の混在スクロール表示完全版 |
