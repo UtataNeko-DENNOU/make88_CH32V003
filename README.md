@@ -28,7 +28,7 @@ make88_CH32V003/
     ├── make88_CH32V003_matrix_led_all_patterns_v2/           # 【第3章】総合動作確認テスト C109 冬コミデモ使用
     ├── make88_CH32V003_matrix_longpress_gauge/               # 【第3章】1ボタン長押しゲージデモ
     ├── make88_CH32V003_matrix_photo_display/                 # 【展示用】静止パターン切り替え表示
-    └── make88_CH32V003_matrix_scroll_comicmarketC109/        # 【第4章】ひらがな・英数スクロール完全版
+    └── make88_CH32V003_matrix_scroll_comicmarketC109/        # 【第4章】ひらがな・英数スクロール
         ├── make88_CH32V003_matrix_scroll_comicmarketC109.ino # メインスケッチ C109 冬コミデモ使用
         ├── font_data.h                                       # 記号・数字・ひらがな・長音符フォント
         └── font_abc_data.h                                   # 6列幅 英大文字・小文字フォント
