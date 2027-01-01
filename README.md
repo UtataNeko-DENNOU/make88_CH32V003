@@ -11,20 +11,20 @@
 
 ```text
 make88_CH32V003/
-├── README.md                                          # 本ドキュメント
-├── STL/                                               # 専用3Dプリントケース STLデータ一式 (v5.17)
-│   ├── CaseBody.stl                                   # ケース本体
-│   ├── SpacerFrameWithBridge.stl                      # プッシュボタン一体型スペーサー枠
-│   └── SlideLid.stl                                   # スライド式裏蓋（段付きレール＆ロック機構付き）
-└── ArduinoIDE/                                        # Arduinoスケッチ・フォントデータ
-    ├── make88_CH32V003_matrix_PD7/                    # 【事前準備】PD7(NRST)のGPIO化ツール
-    ├── make88_CH32V003_matrix_led_all_patterns_v2/    # 【第3章】総合動作確認テスト C109 冬コミデモ用
-    ├── make88_CH32V003_matrix_longpress_gauge/        # 【第3章】1ボタン長押しゲージデモ
-    ├── make88_CH32V003_matrix_photo_display/          # 【展示用】静止パターン切り替え表示
-    └── make88_CH32V003_matrix_scroll_complete/        # 【第4章】ひらがな・英数スクロール完全版
-        ├── make88_CH32V003_matrix_scroll_complete.ino # メインスケッチ
-        ├── font_data.h                                # 記号・数字・ひらがな・長音符フォント
-        └── font_abc_data.h                            # 6列幅 英大文字・小文字フォント
+├── README.md                                                 # 本ドキュメント
+├── STL/                                                      # 専用3Dプリントケース STLデータ一式 (v5.17)
+│   ├── CaseBody.stl                                          # ケース本体
+│   ├── SpacerFrameWithBridge.stl                             # プッシュボタン一体型スペーサー枠
+│   └── SlideLid.stl                                          # スライド式裏蓋（段付きレール＆ロック機構付き）
+└── ArduinoIDE/                                               # Arduinoスケッチ・フォントデータ
+    ├── make88_CH32V003_matrix_PD7/                           # 【事前準備】PD7(NRST)のGPIO化ツール
+    ├── make88_CH32V003_matrix_led_all_patterns_v2/           # 【第3章】総合動作確認テスト C109 冬コミデモ使用
+    ├── make88_CH32V003_matrix_longpress_gauge/               # 【第3章】1ボタン長押しゲージデモ
+    ├── make88_CH32V003_matrix_photo_display/                 # 【展示用】静止パターン切り替え表示
+    └── make88_CH32V003_matrix_scroll_comicmarketC109/        # 【第4章】ひらがな・英数スクロール完全版
+        ├── make88_CH32V003_matrix_scroll_comicmarketC109.ino # メインスケッチ C109 冬コミデモ使用
+        ├── font_data.h                                       # 記号・数字・ひらがな・長音符フォント
+        └── font_abc_data.h                                   # 6列幅 英大文字・小文字フォント
 ```
 
 ### スケッチ役割一覧
@@ -35,7 +35,7 @@ make88_CH32V003/
 | `make88_CH32V003_matrix_led_all_patterns_v2.ino` | **第3章** | 実装後の極性・不点灯・短絡・電源耐性をボタン1つで検証する総合テスト |
 | `make88_CH32V003_matrix_longpress_gauge.ino` | **第3章** | 1ボタン操作用の長押しプログレスゲージ＆達成演出デモ |
 | `make88_CH32V003_matrix_photo_display.ino` | **展示・撮影** | 静止パターン（ドット絵・文字）をボタンで順送り表示するデモコード |
-| `make88_CH32V003_matrix_scroll_complete.ino` | **第4章** | ひらがな（濁点・半濁点分離合成）・英数字の混在スクロール表示完全版 |
+| `make88_CH32V003_matrix_scroll_comicmarketC109.ino` | **第4章** | ひらがな（濁点・半濁点分離合成）・英数字の混在スクロール表示完全版 |
 
 ### 3Dプリントケース（STL）の製作ポイント
 
