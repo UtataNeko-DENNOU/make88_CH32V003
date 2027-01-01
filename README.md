@@ -121,10 +121,10 @@ make88_CH32V003/
   * 裏蓋を段付きレール＋ディテントロック機構付きスライド蓋へ刷新し、開閉の安定性と外周のスリム化を両立しました。
   * スペーサー枠の四隅内側を R4.0mm へスムージングし、ブリッジ梁の厚み増強（1.2mm）および根元補強フィレットを追加して造形性・強度を向上しました。
 
-【ファイル名変更】
-- CaseBody.stl -> Make88_LED_Case_v5_17_Final-CaseBody.stl
-- SpacerFrameWithBridge.stl -> Make88_LED_Case_v5_17_Final-SpacerFrameWithBridge.stl
-- SlideLid.stl -> Make88_LED_Case_v5_17_Final-SlideLid.stl
+  * 【ファイル名変更】
+    - CaseBody.stl -> Make88_LED_Case_v5_17_Final-CaseBody.stl
+    - SpacerFrameWithBridge.stl -> Make88_LED_Case_v5_17_Final-SpacerFrameWithBridge.stl
+    - SlideLid.stl -> Make88_LED_Case_v5_17_Final-SlideLid.stl
   
 * 初版発行後の修正情報やファームウェアのアップデートは随時ここに追記します。
 
