@@ -18,7 +18,7 @@ make88_CH32V003/
 │   └── SlideLid.stl                                   # スライド式裏蓋（段付きレール＆ロック機構付き）
 └── ArduinoIDE/                                        # Arduinoスケッチ・フォントデータ
     ├── make88_CH32V003_matrix_PD7/                    # 【事前準備】PD7(NRST)のGPIO化ツール
-    ├── make88_CH32V003_matrix_led_all_patterns/       # 【第3章】総合動作確認テスト
+    ├── make88_CH32V003_matrix_led_all_patterns_v2/    # 【第3章】総合動作確認テスト C109 冬コミデモ用
     ├── make88_CH32V003_matrix_longpress_gauge/        # 【第3章】1ボタン長押しゲージデモ
     ├── make88_CH32V003_matrix_photo_display/          # 【展示用】静止パターン切り替え表示
     └── make88_CH32V003_matrix_scroll_complete/        # 【第4章】ひらがな・英数スクロール完全版
